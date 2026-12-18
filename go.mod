@@ -1,6 +1,6 @@
 module github.com/golang-migrate/migrate/v4
 
-go 1.26.5
+go 1.27.1
 
 require (
 	cloud.google.com/go/spanner v1.85.0
